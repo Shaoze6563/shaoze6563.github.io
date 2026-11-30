@@ -155,27 +155,13 @@ h1, h2, h3, p { margin: 0; }
 
 .cover-main {
   display: grid;
-  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
   align-items: center;
-  column-gap: clamp(1.75rem, 4.5vw, 5rem);
   padding-block: clamp(3rem, 7vh, 6.5rem);
 }
 
 .cover-copy {
   max-width: 44rem;
   text-shadow: 0 1px 10px #0a0b10de;
-}
-
-.cover-portrait {
-  display: block;
-  width: 100%;
-  max-width: 31.5rem;
-  height: auto;
-  justify-self: end;
-  border-radius: 4px;
-  outline: 1px solid #f7e9d669;
-  outline-offset: 5px;
-  box-shadow: 0 1rem 3.25rem #0a0b1075;
 }
 
 .cover-field {
@@ -420,21 +406,6 @@ h1, h2, h3, p { margin: 0; }
   text-align: right;
 }
 
-@media (max-width: 720px) {
-  .cover-main {
-    grid-template-columns: minmax(0, 1fr);
-    align-content: center;
-    row-gap: 2rem;
-    padding-block: clamp(2.75rem, 9vh, 5rem) 2.15rem;
-  }
-
-  .cover-copy h1 {
-    font-size: clamp(3.6rem, 15vw + 0.75rem, 6.25rem);
-  }
-
-  .cover-portrait { justify-self: start; }
-}
-
 @media (max-width: 650px) {
   .site-header {
     flex-direction: column;
@@ -454,6 +425,15 @@ h1, h2, h3, p { margin: 0; }
   .cover-page .wordmark {
     font-size: 0.625rem;
     letter-spacing: 2px;
+  }
+
+  .cover-main {
+    align-items: end;
+    padding-block: clamp(4.25rem, 20vh, 12rem) 2.15rem;
+  }
+
+  .cover-copy h1 {
+    font-size: clamp(3.6rem, 15vw + 0.75rem, 6.25rem);
   }
 
   .chinese-name { margin-top: 0.9rem; }
