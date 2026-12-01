@@ -192,27 +192,11 @@ h1, h2, h3, p { margin: 0; }
   text-shadow: 0 2px 22px #0a0b1055;
 }
 
-.chinese-name {
-  margin-top: 1.15rem;
-  font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
-  font-size: clamp(1rem, 1.45vw, 1.3rem);
-  letter-spacing: 0.22em;
-  color: var(--muted);
-}
-
 .cover-statement {
   max-width: 34ch;
   margin-top: clamp(1.35rem, 2.5vw, 2.3rem);
   font-size: clamp(1.0625rem, 1.7vw, 1.45rem);
   line-height: 1.45;
-}
-
-.cover-affiliation {
-  max-width: 46ch;
-  margin-top: 0.5rem;
-  font-size: 0.9375rem;
-  line-height: 1.65;
-  color: var(--muted);
 }
 
 .cover-actions {
@@ -482,14 +466,12 @@ h1, h2, h3, p { margin: 0; }
 
   .cover-main {
     align-items: end;
-    padding-block: clamp(4.25rem, 20vh, 12rem) 2.15rem;
+    padding-block: clamp(4.25rem, 20vh, 12rem) clamp(3rem, 10vh, 6rem);
   }
 
   .cover-copy h1 {
     font-size: clamp(3.6rem, 15vw + 0.75rem, 6.25rem);
   }
-
-  .chinese-name { margin-top: 0.9rem; }
 
   .cover-footer {
     padding-block: 0.9rem 1rem;
