@@ -260,7 +260,7 @@ h1, h2, h3, p { margin: 0; }
   text-underline-offset: 0.25em;
 }
 
-/* Research, publications, and CV */
+/* Interior pages */
 .document {
   max-width: 66rem;
   padding-block: clamp(3rem, 6vw, 5.6rem) clamp(3rem, 6vw, 5rem);
@@ -276,6 +276,59 @@ h1, h2, h3, p { margin: 0; }
   font-weight: 400;
   line-height: 0.93;
   letter-spacing: -0.026em;
+}
+
+.about-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(11rem, 16.5rem);
+  align-items: start;
+  gap: 2rem clamp(2rem, 6vw, 6rem);
+}
+
+.about-copy .page-heading { margin-bottom: clamp(1.5rem, 3vw, 2.4rem); }
+
+.about-copy p {
+  max-width: 54ch;
+  color: var(--muted);
+  font-size: clamp(1rem, 1.6vw, 1.15rem);
+  line-height: 1.7;
+}
+
+.about-copy p + p { margin-top: 1rem; }
+
+.about-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+  margin-top: 1.25rem;
+  font-size: 0.9rem;
+}
+
+.about-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+}
+
+.about-portrait {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: min(100%, 16.5rem);
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+  background: #eee9e0;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.about-portrait img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .document-row {
@@ -443,7 +496,7 @@ h1, h2, h3, p { margin: 0; }
     font-size: 0.67rem;
   }
 
-  .document-row { grid-template-columns: minmax(0, 1fr); }
+  .about-layout, .document-row { grid-template-columns: minmax(0, 1fr); }
   .publication-group h2 {
     color: var(--accent);
     font-family: var(--sans);
@@ -466,6 +519,7 @@ h1, h2, h3, p { margin: 0; }
 }
 
 @media (max-width: 360px) {
+  .site-nav { column-gap: 0.35rem; }
   .cover-actions { font-size: 0.8125rem; }
   .cover-actions a { padding-inline: 0.72rem; }
 }
